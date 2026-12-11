@@ -32,7 +32,7 @@ check my straw for everything about me !
 
 <h5 align="center"
   
-big fan of the last guest (reimagined), mcsm, & recently rick and morty... rickorty/dark/pro-shippers dont interact. thank you
+big fan of the last guest (reimagined), mcsm, & recently rick and morty... dark/pro-shippers dont interact as it makes me uncomfy ... thank you
   <h5 align="center"
     
 hi im very chill and friendly ... please don't be scared to int or c+h ... ok...?
