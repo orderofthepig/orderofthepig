@@ -28,11 +28,11 @@ ${\color{pink}(⁠´⁠・⁠(⁠o⁠o⁠)⁠・⁠｀⁠)}$<br>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Caveat&size=30&duration=3000&pause=2000&color=FBDADB&center=true&width=435&lines="Next+time+on+Minecraft%3A+Story+Mode...";"I+never+wanted+to+be+a+hero...;...but+I'm+willing+to+do+the+heroic+thing.";"Dude%2C+why+are+you+being+such+a+tool%3F";"I've+got+your+back%2C+Lukas!";"Eat+this!";"That'll+do%2C+Reuben...+That'll+do.";"Coming+in+hot!";"Flying+pig+jokes+are+totally+played+out.";"Lapis+blue..+Same+color+as+my+underwear.")](https://git.io/typing-svg)
   
-check my straw for everything about me !
+check my straw for dni list & everything about me !
 
 <h5 align="center"
   
-big fan of the last guest (reimagined), mcsm, & recently rick and morty... dark/pro-shippers dont interact as it makes me uncomfy ... thank you
+big fan of the last guest (reimagined), mcsm, & recently rick and morty... dark/pro-shippers dont interact as it makes me uncomfy
   <h5 align="center"
     
 hi im very chill and friendly ... please don't be scared to int or c+h ... ok...?
